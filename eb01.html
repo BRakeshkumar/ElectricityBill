@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <script src="eb01a.js"></script>
+    <script src="eb01b.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="eb01a.css">
+    <script src="eb01a.js"></script>
+    <script src="eb01b.js"></script>
+    <title>Electricity Bill</title>
+</head>
+<body>
+    <table border="26">
+        <tr>
+            <td>  Consumer ID  </td>
+        <td><input type="number" id="numcid" placeholder="0" ></td>
+        </tr>
+        <tr>
+            <td> Previous Reading </td>
+            <td><input id="numpr" type="number" placeholder="0"></td>
+        </tr>
+        <tr>
+            <td>Current Reading</td>
+            <td><input id="numcr" type="number" placeholder="0"></td>
+        </tr>
+        <tr>
+            <td>Consumer Category</td>
+            <td><select name="Category" id="tbxcc" >
+                <option value="commercial">Commercial</option>
+                <option value="agriculture">Agriculture</option>
+                <option value="domestic">Domestic</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td>Net Reading</td>
+            <td><input id="numnr" type="number" placeholder="0"></td>
+        </tr>
+        <tr>
+            <td><button value="Cancel">Cancel</button></td>
+            <td><button value="Find" onclick="btnFindOnclick();"> Find</button></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <table border="1">
+                    <thead>
+                        <tr>
+                        <th>Units Group</th>
+                        <th>Consume units</th>
+                        <th>Per unit Amount</th>
+                        <th>Consume Unit Amount</th>
+                        </tr>
+                    </thead>
+            </td>
+            <tr>
+                <td>000-100</td>
+                <td><input type="number" id="numcuu100" placeholder="0.0" readonly="readonly"></td>
+                <td><input type="number" id="numpuau100" placeholder="0.0" readonly="readonly"></td>
+                <td><input type="number" id="numcuau100" placeholder="0.0" readonly="readonly"></td>
+            </tr>
+            <tr>
+                <td>101-200</td>
+                <td><input type="number" id="numcuu200" placeholder="0.0" readonly="readonly"></td>
+                <td><input type="number" id="numpuau200" placeholder="0.0" readonly="readonly"></td>
+                <td><input type="number" id="numcuau200" placeholder="0.0" readonly="readonly"></td>
+            </tr>
+            <tr>
+                <td>201-400</td>
+                <td><input type="number" id="numcuu400" placeholder="0.0" readonly="readonly"></td>
+                 <td><input type="number" id="numpuau400" placeholder="0.0" readonly="readonly"></td>
+                <td><input type="number" id="numcuau400" placeholder="0.0" readonly="readonly"></td>
+            </tr>
+            <tr>
+                <td>401 - ...</td>
+                <td><input type="number" id="numcua400" placeholder="0.0" readonly="readonly"></td>
+                 <td><input type="number" id="numpuaa400" placeholder="0.0" readonly="readonly"></td>
+                <td><input type="number" id="numcuaa400" placeholder="0.0" readonly="readonly"></td>
+            </tr>
+                </table>
+        </tr>
+
+        <tr> 
+            <td> Tax (%)</td>
+            <td><input type="number" placeholder="0.0" id="numtip" readonly="readonly"></td>
+        </tr>
+        <tr>
+            <td>Tax Amount</td>
+            <td><input type="number" placeholder="0.0" id="numtia" readonly="readonly"></td>
+        </tr>
+        <tr>
+            <td>Meter Charge</td>
+            <td><input type="number" placeholder="0.0" id="nummc" readonly="readonly"></td>
+        </tr>
+        <tr>
+            <td>Net Pay</td>
+            <td><input type="number" placeholder="0.0" id="numnp" readonly="readonly"></td>
+        </tr>
+    </table>
+</body>
+</html>
